@@ -1,0 +1,6 @@
+{
+  "name": "Hot Cool BBQ & Refreshments",
+  "description": "Authentic charcoal BBQ, Seekh Kabab, Fish Special, fresh snacks, and Chai with 2 km home delivery around DHA Phase 2, Islamabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
